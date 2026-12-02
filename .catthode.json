@@ -1,5 +1,18 @@
 {
   "name": "T3 Code",
-  "icon": "fa-solid fa-code",
-  "description": "True-black theme with amber accents for chat, code, and the terminal."
+  "description": "True-black theme with amber accents for chat, code, and the terminal.",
+  "keywords": "t3 code t3code desktop ai coding agent",
+  "icon": {
+    "glyph": "</>"
+  },
+  "install": {
+    "text": "Settings → Appearance → Add theme",
+    "copy": null
+  },
+  "links": [
+    {
+      "label": "Theme JSON",
+      "href": "https://raw.githubusercontent.com/catthode/t3-code/main/catthode.json"
+    }
+  ]
 }
